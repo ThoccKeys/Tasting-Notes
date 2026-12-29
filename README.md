@@ -12,6 +12,7 @@ A coffee recipe notebook that runs in the browser. Pick a brewer, grinder and be
 - Grind history for every brewer and grinder
 - Favourites, a tasting journal and a nook with your own tools on a pegboard, plus a drink menu you can open
 - A window view that follows your time of day and weather
+- Settings for units, font style, text size, contrast, countdown, spoken steps and more
 - Works offline and installs like an app
 
 It is plain HTML, CSS and JavaScript. There is no database, no account and no build step.
@@ -53,4 +54,4 @@ After editing any app file, run `node tools/stamp.mjs`. It gives the offline cop
 
 ## Credits
 
-Recipes link to their sources in the app. Hand grinder starting points follow the ranges published by [Honest Coffee Guide](https://honestcoffeeguide.com/). The bag scanner uses [Tesseract.js](https://github.com/naptha/tesseract.js) and its English data (Apache 2.0), kept in `scan/`. Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0), free for non-commercial use. Fonts are Fraunces, Plus Jakarta Sans and JetBrains Mono under the SIL Open Font License, with licences in `fonts/`.
+Recipes link to their sources in the app. Hand grinder starting points follow the ranges published by [Honest Coffee Guide](https://honestcoffeeguide.com/). The bag scanner uses [Tesseract.js](https://github.com/naptha/tesseract.js) and its English data (Apache 2.0), kept in `scan/`. Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0), free for non-commercial use. Fonts are Fraunces, Plus Jakarta Sans and JetBrains Mono, Atkinson Hyperlegible under the SIL Open Font License, with licences in `fonts/`.
