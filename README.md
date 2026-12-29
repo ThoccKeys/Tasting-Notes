@@ -10,7 +10,7 @@ A coffee recipe notebook that runs in the browser. Pick a brewer, grinder and be
 - Cleaning reminders for espresso machines and grinders, by uses or days
 - Your last setting ready for the next brew, with a suggestion for taste and bean age
 - Grind history for every brewer and grinder
-- Favourites, a tasting journal and a nook with your own tools on a pegboard
+- Favourites, a tasting journal and a nook with your own tools on a pegboard, plus a drink menu you can open
 - A window view that follows your time of day and weather
 - Works offline and installs like an app
 
