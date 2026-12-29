@@ -5,6 +5,7 @@ A coffee recipe notebook that runs in the browser. Pick a brewer, grinder and be
 - 24 recipes for AeroPress, Hario Switch, French press, cold brew, moka pot and espresso, plus a builder for your own
 - Starting settings for 18 grinders, or add your own
 - A baseline grind for each bean from its roast, process, variety, altitude, tasting notes and age
+- A scanner that fills in a bean from one or two photos of the bag, read on the device
 - Your last setting ready for the next brew, with a suggestion for taste and bean age
 - Grind history for every brewer and grinder
 - Favourites, a tasting journal and a pegboard of your own tools
@@ -46,4 +47,4 @@ After editing any app file, run `node tools/stamp.mjs`. It gives the offline cop
 
 ## Credits
 
-Recipes link to their sources in the app. Hand grinder starting points follow the ranges published by [Honest Coffee Guide](https://honestcoffeeguide.com/). Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0), free for non-commercial use. Fonts are Fraunces, Plus Jakarta Sans and JetBrains Mono under the SIL Open Font License, with licences in `fonts/`.
+Recipes link to their sources in the app. Hand grinder starting points follow the ranges published by [Honest Coffee Guide](https://honestcoffeeguide.com/). The bag scanner uses [Tesseract.js](https://github.com/naptha/tesseract.js) and its English data (Apache 2.0), kept in `scan/`. Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0), free for non-commercial use. Fonts are Fraunces, Plus Jakarta Sans and JetBrains Mono under the SIL Open Font License, with licences in `fonts/`.
