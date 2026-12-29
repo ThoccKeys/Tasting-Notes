@@ -23,6 +23,8 @@ const GRINDERS=[
 {id:'skerton',name:'Hario Skerton Pro',unit:'notches',v:[2,2,3,3,4,4,1],n:1,step:1,noesp:1},
 {id:'ode',name:'Fellow Ode Gen 2',unit:'dial',v:[1,2,4,6,7,9,1],n:.3,step:.1,noesp:1},
 {id:'enc',name:'Baratza Encore',unit:'dial',v:[6,10,14,17,22,28,5],n:1,step:1,noesp:1}];
+// starting settings come from the shared micron scale in grind.js
+GRINDERS.forEach(g=>{g.a=Grind.ANCHOR[g.id];g.v=Grind.LV.map(u=>Grind.toSet(g,u))});
 const RINSE='Rinse the paper filter with hot water, then empty the server';
 const RECIPES=[
 {id:'hoff-ap',brewer:'aeropress',name:'The Ultimate AeroPress',by:'James Hoffmann',why:'Light, clean and hard to get wrong. The everyday default.',dose:11,ice:0,temp:100,lv:2,pos:'Standard',

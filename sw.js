@@ -1,7 +1,7 @@
 /* Keeps the whole app on the device so it opens without a connection.
    VERSION is set by tools/stamp.mjs. Run it after changing any file listed here, or visitors keep the old copy. */
-const VERSION='93e9fd816f';
-const FILES=['./','index.html','app.js','board.js','data.js','scene.js','views.js','manifest.webmanifest','me.webmanifest','fonts/fraunces.woff2','fonts/plus-jakarta-sans.woff2','fonts/jetbrains-mono.woff2','icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
+const VERSION='e7e0eb6ceb';
+const FILES=['./','index.html','app.js','board.js','grind.js','data.js','scene.js','views.js','manifest.webmanifest','me.webmanifest','fonts/fraunces.woff2','fonts/plus-jakarta-sans.woff2','fonts/jetbrains-mono.woff2','icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
 const APP='tasting-notes-'+VERSION,PROFILES='tasting-notes-profiles',here=u=>new URL(u,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(APP).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('tasting-notes-')&&k!==APP&&k!==PROFILES).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
