@@ -9,7 +9,7 @@ const pts=g=>g.a?AT.map((u,i)=>[u,g.a[i]]).filter(p=>p[1]!==null):[6,0,1,2,3,4,5
 const line=(P,x,i,o)=>{let k=1;while(k<P.length-1&&x>P[k][i])k++;const a=P[k-1],b=P[k];return a[o]+(x-a[i])*(b[o]-a[o])/((b[i]-a[i])||1)};
 const round=(x,s)=>+(Math.round(x/s)*s).toFixed(2);
 const toSet=(g,um)=>Math.max(g.a&&g.a[0]<1?0:g.step,round(line(pts(g),um,0,1),g.step)),toUm=(g,v)=>Math.max(60,Math.round(line(pts(g),v,1,0)));
-const ROAST={Light:[-7,'Light roast is dense and slow to extract'],'Light-medium':[-3.5,'Light-medium roast is fairly dense'],Medium:[0,'Medium roast is the reference'],'Medium-dark':[4,'Medium-dark roast extracts a little faster'],Dark:[8,'Dark roast is porous and extracts fast']};
+const ROAST={Light:[-7,'Light roast is dense and slow to extract'],'Light-medium':[-3.5,'Medium-light roast is fairly dense'],Medium:[0,'Medium roast is the reference'],'Medium-dark':[4,'Medium-dark roast extracts a little faster'],Dark:[8,'Dark roast is porous and extracts fast']};
 const PROCESS={Washed:[0,'Washed is the reference'],Honey:[1.5,'Honey sits between washed and natural'],Natural:[3,'Naturals usually do better slightly coarser'],Anaerobic:[4,'Anaerobic coffees extract readily',1],'Co-ferment':[4,'Co-ferments extract readily',1],'Wet-hulled':[0,'Little is published for wet-hulled, so the range is wider',1],Mixed:[0,'Mixed processes, so the range is wider',1]};
 const SPECIES={Arabica:[0,''],Robusta:[3,'Robusta turns harsh when ground too fine'],'Arabica and Robusta':[1.5,'Some Robusta in the blend'],Liberica:[0,'Little is published for Liberica, so the range is wider',1]};
 // varieties with a published grind effect. Others are saved and shown but do not move the number

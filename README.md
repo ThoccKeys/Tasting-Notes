@@ -5,7 +5,8 @@ A coffee recipe notebook that runs in the browser. Pick a brewer, grinder and be
 - 24 recipes for AeroPress, Hario Switch, French press, cold brew, moka pot and espresso, plus a builder for your own
 - Starting settings for 18 grinders, or add your own
 - A baseline grind for each bean from its roast, process, variety, altitude, tasting notes and age
-- A scanner that fills in a bean from one or two photos of the bag, read on the device
+- A scanner that fills in a bean from the live camera or from photos of the bag, read on the device
+- Cleaning reminders for espresso machines and grinders, by uses or days
 - Your last setting ready for the next brew, with a suggestion for taste and bean age
 - Grind history for every brewer and grinder
 - Favourites, a tasting journal and a pegboard of your own tools
@@ -40,6 +41,10 @@ Profile files are as public as the site, so check a backup before you add it. It
 ## How grind sizes are worked out
 
 All of this is in `grind.js`. Every grinder is placed on one micron scale using the ranges from [Honest Coffee Guide](https://honestcoffeeguide.com/), so a size can move between grinders. A bean's details then shift the recipe's size by a few percent. Whether each detail means finer or coarser follows published guidance, such as [Counter Culture on roast, variety and elevation](https://counterculturecoffee.com/blogs/counter-culture-coffee/coffee-basics-grind-size). The amounts are this app's own starting estimates, and taste feedback takes over after the first brew.
+
+## Cleaning reminders
+
+The intervals and their sources are in `care.js`. Reminders show inside the app. The site has no server, so it cannot send notifications.
 
 ## Changing the app
 
