@@ -1,4 +1,4 @@
-/* The pegboard: owned tools hang on the wall; tapping one flies it to the counter. Canvas paints the wood, SVG holds the tools.
+/* The nook, a pegboard: owned tools hang on the wall; tapping one flies it to the counter. Canvas paints the wood, SVG holds the tools.
    Tools are simplified illustrations: the right kind, colour and proportions, no logos. Origin of each drawing is its bottom centre. */
 const Board=(()=>{
 const g=(id,...st)=>`<linearGradient id="${id}" x1="0" x2="1" y1="0" y2="0">${st.map(([o,c])=>`<stop offset="${o}" stop-color="${c}"/>`).join('')}</linearGradient>`;

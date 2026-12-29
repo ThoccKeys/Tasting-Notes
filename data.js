@@ -122,7 +122,19 @@ const RECIPES=[
 {id:'moka-ice',brewer:'moka',iced:1,name:'Iced Moka Latte',by:'Fig Jar',why:'Short, strong moka over a full glass of ice and milk.',dose:16,ice:200,temp:100,lv:2,iceAfter:1,
  prep:['Boil the water first','Pour {w:130} g into the base, below the safety valve','Fill the basket with {dose} g coffee and level it. Do not tamp','The base is hot now. Hold it with a cloth and screw the top on firmly'],
  steps:[['heat',120,0,'Medium-low, lid open so you can watch'],['rise',90,130,'Stop as soon as it thins and starts to sputter'],['off',5,0,'At the first gurgle, whatever the timer says'],['wait',15,0,'Run cold water over the base, not the top',{t:'Cool the base'}]],
- after:['Fill a tall glass with about {ice} g ice','Pour in cold milk to about halfway','Sweeten if you like. They use maple syrup','Pour the moka over the top'],src:'https://www.figjar.com/moka-pot-latte-iced/',note:'They measure by spoon and by eye. The weights and step times here are estimates for a 3-cup pot.'}
+ after:['Fill a tall glass with about {ice} g ice','Pour in cold milk to about halfway','Sweeten if you like. They use maple syrup','Pour the moka over the top'],src:'https://www.figjar.com/moka-pot-latte-iced/',note:'They measure by spoon and by eye. The weights and step times here are estimates for a 3-cup pot.'},
+{id:'ap-strong',brewer:'aeropress',name:'Strong Base for Milk',by:'Coffee Gear Hub',why:'A short, dense brew that stands in for a double shot. The Drinks book uses it.',dose:18,ice:0,temp:93,lv:1,pos:'Standard',
+ prep:['Rinse the paper filter and lock the cap on','Stand it on a sturdy mug. Never press onto thin glass','Add {dose} g coffee, shake it level and tare the scale'],
+ steps:[['pour',8,60,'Wet all the grounds'],['stir',10,0,'Stir well, there is not much water'],['plunger',7,0,'About 1 cm in, to stop the drip'],['wait',35,0,'',{t:'Steep'}],['press',30,0,'Slow, firm pressure. Stop at the hiss']],
+ src:'https://www.coffeegearhub.com/aeropress-espresso-concentrate/',note:'18 g to 60 g gives about 45 g of concentrate. It is not true espresso, so there is no crema. The split between steps is an estimate.'},
+{id:'moka-strong',brewer:'moka',name:'Short Moka for Milk',by:'Brew Gazette',why:'A full basket with less water in the base. Shorter and stronger, made for milk.',dose:16,ice:0,temp:100,lv:2,
+ prep:['Boil the water first','Pour {w:100} g into the base of a 3-cup pot, well below the safety valve','Fill the basket with {dose} g coffee and level it. Do not tamp, and never leave it part full','The base is hot now. Hold it with a cloth and screw the top on firmly'],
+ steps:[['heat',100,0,'Medium-low, lid open so you can watch'],['rise',60,100,'Dark and slow. With less water it ends sooner than usual'],['off',5,0,'At the first gurgle, whatever the timer says. Do not let the base boil dry'],['wait',10,0,'Run cold water over the base, not the top',{t:'Cool the base'}]],
+ after:['Stir the coffee in the pot, then pour'],src:'https://brewgazette.com/moka-pot-ratio/',note:'Their rule: strength comes from less water, never less coffee. About two thirds of the water reaches the top. The 100 g and the step times are estimates.'},
+{id:'fp-strong',brewer:'french',name:'Strong Base for Milk',by:'Home Cafe Lab',why:'1 to 4, steeped and pressed. The most forgiving stand-in for espresso.',dose:30,ice:0,temp:95,lv:4,
+ prep:['Use a small press, 350 ml or so. In a big one the plunger may not reach','Warm the press with hot water, then empty it','Add {dose} g coffee and tare the scale'],
+ steps:[['pour',8,120,'Wet all the grounds'],['stir',12,0,'Stir well, it will look like mud'],['wait',220,0,'Lid on, plunger up',{t:'Steep'}],['press',25,0,'Slow and gentle. Stop if it pushes back']],
+ after:['Pour it all straight away'],src:'https://homecafelab.com/recipes/latte-without-espresso-machine',note:'They use 20 g to 80 g water. We scaled it up because the grounds hold on to about half the water, which leaves around 60 g in the cup.'}
 ].map(r=>({...r,builtin:1,steps:r.steps.map(([k,s,w,d,o={}])=>({k,s,w,d,...o}))}));
 
 // Look: app themes (colours live in index.html under data-look) and pegboard paint.
