@@ -1,0 +1,29 @@
+{
+ "name": "Tasting Notes: Your Caffeine Companion",
+ "short_name": "Tasting Notes",
+ "id": "./me",
+ "start_url": "./?profile=me",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F7F4EF",
+ "theme_color": "#F7F4EF",
+ "description": "A coffee recipe notebook with timed, step-by-step brewing. Works offline.",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

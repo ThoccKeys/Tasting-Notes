@@ -1,0 +1,43 @@
+# Tasting Notes: Your Caffeine Companion
+
+A coffee recipe notebook that runs in the browser. Pick a brewer, grinder and bean, then follow a timed guide that tells you what the scale should read.
+
+- 24 recipes for AeroPress, Hario Switch, French press, cold brew, moka pot and espresso, plus a builder for your own
+- Starting settings for 18 grinders, or add your own
+- Grind, dose and temperature saved for each bean
+- Favourites, a tasting journal and a pegboard of your own tools
+- A window view that follows your time of day and weather
+- Works offline and installs like an app
+
+It is plain HTML, CSS and JavaScript. There is no database, no account and no build step.
+
+## Put it online
+
+In the repository settings, open **Pages**, choose **Deploy from a branch**, then `main` and `/ (root)`.
+
+To try it on your own computer: `python3 -m http.server`, then open `http://localhost:8000`.
+
+## Where data is kept
+
+Everything a visitor saves stays in that browser on that device. **Save, move or install** in the app downloads a backup file and loads one on another device.
+
+## Preloaded profiles
+
+A file in `profiles/` is a set of data that ships with the site. Open the site once with its name and that device remembers it:
+
+    https://<you>.github.io/<repo>/?profile=me
+
+- To update a profile, download a backup in the app and save it over `profiles/me.json`.
+- New items are added on the next visit. Items changed or deleted on that device are left alone.
+- To add someone else, save their backup as `profiles/their-name.json`.
+- To stop using a profile on a device, open the site with `?profile=none`.
+
+Profile files are as public as the site, so check a backup before you add it. It includes journal notes, bean notes and the place set for the weather.
+
+## Changing the app
+
+After editing any app file, run `node tools/stamp.mjs`. It gives the offline copy a new version so visitors get the update. Changes in `profiles/` do not need it.
+
+## Credits
+
+Recipes link to their sources in the app. Hand grinder starting points follow the ranges published by [Honest Coffee Guide](https://honestcoffeeguide.com/). Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0), free for non-commercial use. Fonts are Fraunces, Plus Jakarta Sans and JetBrains Mono under the SIL Open Font License, with licences in `fonts/`.
