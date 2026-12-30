@@ -1,6 +1,6 @@
 /* Keeps the whole app on the device so it opens without a connection.
    VERSION is set by tools/stamp.mjs. Run it after changing any file listed here, or visitors keep the old copy. */
-const VERSION='6aa99d1a92';
+const VERSION='6e3ff417a3';
 const FILES=['./','index.html','app.js','board.js','grind.js','care.js','scan.js','data.js','drinks.js','scene.js','views.js','manifest.webmanifest','me.webmanifest','fonts/fraunces.woff2','fonts/plus-jakarta-sans.woff2','fonts/jetbrains-mono.woff2','fonts/atkinson-400.woff2','fonts/atkinson-700.woff2','icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
 const APP='tasting-notes-'+VERSION,PROFILES='tasting-notes-profiles',READER='tasting-notes-reader-1',here=u=>new URL(u,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil(caches.open(APP).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));

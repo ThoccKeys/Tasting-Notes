@@ -1,7 +1,7 @@
 // Built-in recipes. steps: [kind, seconds, grams of water added, detail, {t:title, c:water °C}]
 // Tokens in text: {dose} {ice} {temp} and {w:120} (grams that scale with the recipe).
 const LEVELS=['Very fine','Fine','Medium-fine','Medium','Medium-coarse','Coarse','Espresso'];
-const KINDS={pour:'Pour',wait:'Wait',bloom:'Bloom',stir:'Stir',swirl:'Swirl',plunger:'Insert the plunger',press:'Press',cap:'Cap it',flip:'Flip onto the cup',open:'Open the switch',close:'Close the switch',drain:'Let it drain',infuse:'Pre-infuse',pull:'Pull the shot',heat:'Put it on the heat',rise:'Coffee rises',off:'Take it off the heat',skim:'Skim the top',lower:'Lower the plunger',other:'Do this'};
+const KINDS={pour:'Pour',wait:'Wait',bloom:'Bloom',pb:'Pour and bloom',stir:'Stir',swirl:'Swirl',plunger:'Insert the plunger',press:'Press',cap:'Cap it',flip:'Flip onto the cup',open:'Open the switch',close:'Close the switch',drain:'Let it drain',infuse:'Pre-infuse',pull:'Pull the shot',heat:'Put it on the heat',rise:'Coffee rises',off:'Take it off the heat',skim:'Skim the top',lower:'Lower the plunger',other:'Do this'};
 // v = starting setting for each LEVEL; n = one sensible adjustment; noesp: cannot grind fine enough, or evenly enough, for espresso
 // rot = [numbers per turn, clicks per number]: v counts clicks from zero and the app shows it the way the dial reads, turn.number.click
 const GRINDERS=[
