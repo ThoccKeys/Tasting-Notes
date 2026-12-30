@@ -2,11 +2,11 @@
 
 A coffee recipe notebook that runs in the browser. Pick a brewer, grinder and bean, then follow a timed guide that tells you what the scale should read.
 
-- 27 recipes for AeroPress, Hario Switch, French press, cold brew, moka pot and espresso, plus a builder for your own
+- 32 recipes for AeroPress, Hario Switch (01, 02 and 03), Hario V60 (01 and 02), French press, cold brew, moka pot and espresso, plus a builder for your own
 - A drinks book, from cortado to sea salt latte, for an espresso machine or a short strong brew from an AeroPress, moka pot or French press
 - Starting settings for 18 grinders, or add your own
 - A baseline grind for each bean from its roast, process, variety, altitude, tasting notes and age
-- A scanner that fills in a bean from the live camera or from photos of the bag, read on the device
+- A scanner that fills in a bean from a picture you take of the label or from photos of the bag. Pictures are read on the device and not kept
 - Cleaning reminders for espresso machines and grinders, by uses or days
 - Your last setting ready for the next brew, with a suggestion for taste and bean age
 - Grind history for every brewer and grinder
