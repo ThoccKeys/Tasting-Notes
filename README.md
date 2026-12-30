@@ -3,6 +3,7 @@
 A coffee recipe notebook that runs in the browser. Pick a brewer, grinder and bean, then follow a timed guide that tells you what the scale should read.
 
 - 32 recipes for AeroPress, Hario Switch (01, 02 and 03), Hario V60 (01 and 02), French press, cold brew, moka pot and espresso, plus a builder for your own
+- Show recipes and drinks only for the brewers you own
 - A drinks book, from cortado to sea salt latte, for an espresso machine or a short strong brew from an AeroPress, moka pot or French press
 - Starting settings for 18 grinders, or add your own
 - A grind size chart for your own grinder, with the size to use marked
