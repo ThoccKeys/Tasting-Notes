@@ -10,9 +10,9 @@ A coffee recipe notebook that runs in the browser. Pick a brewer, grinder and be
 - How much coffee is left in each bag, with a warning when one brew remains
 - Coffee, water and ratio that move together, or separately if you prefer
 - A baseline grind for each bean from its roast, process, variety, altitude, tasting notes and age
-- A scanner that fills in a bean from a picture you take of the label or from photos of the bag. Pictures are read on the device and not kept
+- A scanner that fills in a bean from a picture you take of the label or from photos of the bag. It recognises tasting notes, varieties and processes even when the label has no headings, and uses the common name for each. Pictures are read on the device and not kept
 - Cleaning reminders for espresso machines and grinders, by uses or days
-- Your last setting ready for the next brew, with a suggestion for taste and bean age
+- Your last setting ready for the next brew, with a suggestion for taste (sour, flat, balanced or bitter) and bean age. After a brew you can correct the grind you used and set the next one yourself
 - Grind history for every brewer and grinder
 - Favourites, a tasting journal and a nook with your own tools on a pegboard, plus a drink menu you can open
 - A window view that follows your time of day and weather
